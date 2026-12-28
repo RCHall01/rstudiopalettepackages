@@ -14,6 +14,7 @@ This is a collection of custom RStudio Color Palettes that offer alternatives to
 ## Others
 - MVZlibrary ([repo,](https://github.com/eachambers/MVZlibrary) [example](https://github.com/eachambers/MVZlibrary/blob/main/man/figures/README-ensatina-1.png)): a theme based around the Grinnell-Miller library at the Museum of Vertebrate Zoology at UC Berkley offering 10 palettes
 - nationalparkcolors ([repo,](https://github.com/katiejolly/nationalparkcolors) [example](https://github.com/katiejolly/nationalparkcolors/blob/master/man/figures/README-unnamed-chunk-6-4.png)): a theme based on the colors used in National Park posters (both WPA and modern remakes) offering 25 palettes
+- NatParksPalettes ([repo,](https://github.com/kevinsblake/NatParksPalettes) [example](https://github.com/kevinsblake/NatParksPalettes/blob/main/photos/Acadia.png)): a theme based on the colors of National Parks offering 30 palettes, including 12 colorblind-friendly palettes
 - PNWColors ([repo,](https://github.com/jakelawlor/PNWColors) [example](https://github.com/jakelawlor/PNWColors/blob/master/ReadMeFigures/WAcolors.Starfish.jpg)): a theme based on the colors of Washington and the Pacific Northwest offering 14 color palettes
 
 ([repo,]() [example]()):
